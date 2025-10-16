@@ -1,0 +1,21 @@
+.app {
+  text-align: center;
+  background-color: #f0f4ff;
+  padding: 50px;
+  border-radius: 10px;
+  width: 60%;
+  margin: 50px auto;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.greeting {
+  color: #0078d7;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
